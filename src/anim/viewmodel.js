@@ -64,12 +64,12 @@ const KIND_OF = { ak: 'rifle', m4: 'rifle', awp: 'sniper', glock: 'pistol', usp:
 const GRIPS = {
   rifle: {
     R: { off: V(0.034, -0.02, -0.006), n: V(-0.97, 0, -0.24).normalize(), t: V(0, 0.99, -0.14).normalize(), roll: 0, curl: 0.8, index: 0.22, thumb: 0.9, bend: 0.42, fore: V(-0.66, 0.52, -0.54).normalize() },
-    L: { off: V(-0.012, -0.042, 0), n: V(0.3, 0.95, 0).normalize(), t: V(0, 0, -1), roll: -0.35, curl: 0.74, thumb: 0.55, bend: 0.42, fore: V(0.62, 0.62, -0.48).normalize() },
+    L: { off: V(0, -0.027, 0), n: V(0, 1, 0), t: V(-1, 0, 0), roll: 0, curl: 0.62, thumb: 0.55, bend: 0.42, fore: V(0.62, 0.62, -0.48).normalize() },
     rack: { at: V(0.075, 0.085, -0.055), n: V(-0.25, -0.97, 0).normalize(), t: V(0, 0, -1), roll: 0, curl: 0.78, thumb: 0.5, fore: V(0.62, 0.62, -0.48).normalize() },
   },
   sniper: {
     R: { off: V(0.034, -0.02, -0.006), n: V(-0.97, 0, -0.24).normalize(), t: V(0, 0.99, -0.14).normalize(), roll: 0, curl: 0.8, index: 0.22, thumb: 0.9, bend: 0.42, fore: V(-0.66, 0.52, -0.54).normalize() },
-    L: { off: V(-0.012, -0.042, 0), n: V(0.3, 0.95, 0).normalize(), t: V(0, 0, -1), roll: -0.35, curl: 0.74, thumb: 0.55, bend: 0.42, fore: V(0.62, 0.62, -0.48).normalize() },
+    L: { off: V(0, -0.027, 0), n: V(0, 1, 0), t: V(-1, 0, 0), roll: 0, curl: 0.62, thumb: 0.55, bend: 0.42, fore: V(0.62, 0.62, -0.48).normalize() },
     rack: { at: V(0.09, 0.085, 0.02), n: V(-0.25, -0.97, 0).normalize(), t: V(0, 0, -1), roll: 0, curl: 0.78, thumb: 0.5, fore: V(0.62, 0.62, -0.48).normalize() },
   },
   pistol: {
