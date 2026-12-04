@@ -171,8 +171,10 @@ export class Arm {
     const strap = mk(scaled(new THREE.BoxGeometry(0.078, 0.03, 0.074), 1, 1, 0.92), S.strap, 'strap');
     strap.position.y = fl * 0.62;
     this.fore.add(strap);
+    // 肘部护具：第一人称里肘常进画面，护具会被透视放大成一个黑球挡手 → 默认隐藏
     const pad = mk(scaled(new THREE.SphereGeometry(0.052, 12, 8), 1, 1.25, 0.9), S.pad, 'elbowPad');
     pad.position.set(0, 0, -0.012);
+    pad.visible = false;
     this.elbow.add(pad);
 
     // 腕

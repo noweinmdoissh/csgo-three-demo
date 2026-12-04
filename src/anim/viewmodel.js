@@ -63,31 +63,31 @@ const KIND_OF = { ak: 'rifle', m4: 'rifle', awp: 'sniper', glock: 'pistol', usp:
 //   at   : 左手拉机柄 / 拉套筒时的目标点（相对 gripR）
 const GRIPS = {
   rifle: {
-    R: { off: V(0.034, -0.02, -0.006), n: V(-0.97, 0, -0.24).normalize(), t: V(0, 0.99, -0.14).normalize(), roll: 0, curl: 0.8, index: 0.22, thumb: 0.9, bend: 1.1, fore: V(-0.66, 0.52, -0.54).normalize() },
-    L: { off: V(-0.012, -0.042, 0), n: V(0.3, 0.95, 0).normalize(), t: V(0, 0, -1), roll: -0.35, curl: 0.74, thumb: 0.55, bend: 1.1, fore: V(0.62, 0.62, -0.48).normalize() },
+    R: { off: V(0.034, -0.02, -0.006), n: V(-0.97, 0, -0.24).normalize(), t: V(0, 0.99, -0.14).normalize(), roll: 0, curl: 0.8, index: 0.22, thumb: 0.9, bend: 0.42, fore: V(-0.66, 0.52, -0.54).normalize() },
+    L: { off: V(-0.012, -0.042, 0), n: V(0.3, 0.95, 0).normalize(), t: V(0, 0, -1), roll: -0.35, curl: 0.74, thumb: 0.55, bend: 0.42, fore: V(0.62, 0.62, -0.48).normalize() },
     rack: { at: V(0.075, 0.085, -0.055), n: V(-0.25, -0.97, 0).normalize(), t: V(0, 0, -1), roll: 0, curl: 0.78, thumb: 0.5, fore: V(0.62, 0.62, -0.48).normalize() },
   },
   sniper: {
-    R: { off: V(0.034, -0.02, -0.006), n: V(-0.97, 0, -0.24).normalize(), t: V(0, 0.99, -0.14).normalize(), roll: 0, curl: 0.8, index: 0.22, thumb: 0.9, bend: 1.1, fore: V(-0.66, 0.52, -0.54).normalize() },
-    L: { off: V(-0.012, -0.042, 0), n: V(0.3, 0.95, 0).normalize(), t: V(0, 0, -1), roll: -0.35, curl: 0.74, thumb: 0.55, bend: 1.1, fore: V(0.62, 0.62, -0.48).normalize() },
+    R: { off: V(0.034, -0.02, -0.006), n: V(-0.97, 0, -0.24).normalize(), t: V(0, 0.99, -0.14).normalize(), roll: 0, curl: 0.8, index: 0.22, thumb: 0.9, bend: 0.42, fore: V(-0.66, 0.52, -0.54).normalize() },
+    L: { off: V(-0.012, -0.042, 0), n: V(0.3, 0.95, 0).normalize(), t: V(0, 0, -1), roll: -0.35, curl: 0.74, thumb: 0.55, bend: 0.42, fore: V(0.62, 0.62, -0.48).normalize() },
     rack: { at: V(0.09, 0.085, 0.02), n: V(-0.25, -0.97, 0).normalize(), t: V(0, 0, -1), roll: 0, curl: 0.78, thumb: 0.5, fore: V(0.62, 0.62, -0.48).normalize() },
   },
   pistol: {
-    R: { off: V(0.033, -0.012, -0.004), n: V(-0.95, 0, -0.3).normalize(), t: V(0, 0.96, -0.28).normalize(), roll: 0, curl: 0.72, index: 0.22, thumb: 0.9, bend: 1.1, fore: V(-0.66, 0.52, -0.54).normalize() },
-    L: { off: V(-0.05, -0.006, 0.014), n: V(0.9, 0, -0.42).normalize(), t: V(0, 0.96, -0.28).normalize(), roll: 0.3, curl: 0.86, thumb: 0.3, bend: 1.1, fore: V(0.62, 0.62, -0.48).normalize() },
+    R: { off: V(0.033, -0.012, -0.004), n: V(-0.95, 0, -0.3).normalize(), t: V(0, 0.96, -0.28).normalize(), roll: 0, curl: 0.72, index: 0.22, thumb: 0.9, bend: 0.42, fore: V(-0.66, 0.52, -0.54).normalize() },
+    L: { off: V(-0.05, -0.006, 0.014), n: V(0.9, 0, -0.42).normalize(), t: V(0, 0.96, -0.28).normalize(), roll: 0.3, curl: 0.86, thumb: 0.3, bend: 0.42, fore: V(0.62, 0.62, -0.48).normalize() },
     rack: { at: V(0, 0.075, -0.04), n: V(0, -1, 0), t: V(0, 0, 1), roll: 0, curl: 0.6, thumb: 0.3, fore: V(0.62, 0.62, -0.48).normalize() },
   },
   knife: {
-    R: { off: V(0.028, 0.017, 0), n: V(-1, 0, 0), t: V(0, 0, -1), roll: 0, curl: 0.95, index: 0.95, thumb: 0.85, bend: 1.2, fore: V(-0.66, 0.52, -0.54).normalize() },
-    L: { off: V(-0.16, -0.22, 0.1), n: V(0.2, 1, 0).normalize(), t: V(0, 0, -1), roll: -0.4, curl: 0.4, thumb: 0.4, bend: 1.2, fore: V(0.62, 0.62, -0.48).normalize() },
+    R: { off: V(0.028, 0.017, 0), n: V(-1, 0, 0), t: V(0, 0, -1), roll: 0, curl: 0.95, index: 0.95, thumb: 0.85, bend: 0.52, fore: V(-0.66, 0.52, -0.54).normalize() },
+    L: { off: V(-0.16, -0.22, 0.1), n: V(0.2, 1, 0).normalize(), t: V(0, 0, -1), roll: -0.4, curl: 0.4, thumb: 0.4, bend: 0.52, fore: V(0.62, 0.62, -0.48).normalize() },
   },
   grenade: {
-    R: { off: V(0.0465, 0, 0), n: V(-1, 0, 0), t: V(0, 1, 0), roll: 0, curl: 0.8, index: 0.8, thumb: 0.6, bend: 1.1, fore: V(-0.66, 0.52, -0.54).normalize() },
-    L: { off: V(-0.12, -0.2, 0.1), n: V(0.2, 1, 0).normalize(), t: V(0, 0, -1), roll: -0.4, curl: 0.5, thumb: 0.4, bend: 1.2, fore: V(0.62, 0.62, -0.48).normalize() },
+    R: { off: V(0.0465, 0, 0), n: V(-1, 0, 0), t: V(0, 1, 0), roll: 0, curl: 0.8, index: 0.8, thumb: 0.6, bend: 0.42, fore: V(-0.66, 0.52, -0.54).normalize() },
+    L: { off: V(-0.12, -0.2, 0.1), n: V(0.2, 1, 0).normalize(), t: V(0, 0, -1), roll: -0.4, curl: 0.5, thumb: 0.4, bend: 0.52, fore: V(0.62, 0.62, -0.48).normalize() },
   },
   c4: {
-    R: { off: V(0.098, -0.01, 0), n: V(-1, 0, 0), t: V(0, 0, -1), roll: 0, curl: 0.62, index: 0.62, thumb: 0.4, bend: 1.1, fore: V(-0.66, 0.52, -0.54).normalize() },
-    L: { off: V(-0.098, -0.01, 0), n: V(1, 0, 0), t: V(0, 0, -1), roll: 0, curl: 0.62, thumb: 0.4, bend: 1.1, fore: V(0.62, 0.62, -0.48).normalize() },
+    R: { off: V(0.098, -0.01, 0), n: V(-1, 0, 0), t: V(0, 0, -1), roll: 0, curl: 0.62, index: 0.62, thumb: 0.4, bend: 0.42, fore: V(-0.66, 0.52, -0.54).normalize() },
+    L: { off: V(-0.098, -0.01, 0), n: V(1, 0, 0), t: V(0, 0, -1), roll: 0, curl: 0.62, thumb: 0.4, bend: 0.42, fore: V(0.62, 0.62, -0.48).normalize() },
   },
 };
 /** 抓弹匣时左手的手型：掌心朝上托住弹匣底。 */
@@ -204,6 +204,8 @@ export class ViewModel {
     this._lAt = new THREE.Vector3();
     this._hy = new THREE.Vector3(); this._hx = new THREE.Vector3();
     this._ht1 = new THREE.Vector3(); this._ht2 = new THREE.Vector3();
+    this._hu = new THREE.Vector3(); this._hu2 = new THREE.Vector3();
+    this._hp = new THREE.Vector3(); this._hq = new THREE.Vector3();
     this._elbow = new THREE.Vector3(); this._sh = new THREE.Vector3(); this._fore = new THREE.Vector3();
     const mkFrame = () => ({
       n: new THREE.Vector3(0, 1, 0), t: new THREE.Vector3(0, 0, -1), off: new THREE.Vector3(),
@@ -684,8 +686,21 @@ export class ViewModel {
 
     // 腕 → 肘 → 肩
     wrist.copy(palm).addScaledVector(y, -PALM_LEN);
-    // 肘 = 腕 − fore × 可见长度；前臂网格本身不变，只是从肘往后的部分都在画外
-    const e = this._elbow.copy(wrist).addScaledVector(F.fore, -(side > 0 ? FORE_VISIBLE.R : FORE_VISIBLE.L));
+    const fl = side > 0 ? FORE_VISIBLE.R : FORE_VISIBLE.L;
+    // 肘的方向直接给定（后、下、外），不再从指尖方向反推：
+    // 四指横绕握把时指尖方向几乎纯朝前（y.z≈-0.97），垂直于 y 的平面里
+    // z 方向没有自由度，从 y 反推会把肘锁到枪前方、进入画面。
+    // 肘的方向从手型求解：腕→肘 = cos(bend)·y + sin(bend)·u，
+    // u 在垂直于 y 的平面内，取"下 + 外"的投影 —— 弯折恒为 F.bend，肘恒在下方。
+    // （固定 ed 只对握把手成立：护木手实测弯折 72°、刀 79°，必须按手型算。）
+    const u = this._hu.set(side * 0.35, -0.9, 0.0);
+    u.addScaledVector(y, -u.dot(y));
+    const ul = u.length();
+    const ed = this._hu2.copy(y).multiplyScalar(Math.cos(F.bend));
+    if (ul > 1e-4) ed.addScaledVector(u.multiplyScalar(1 / ul), Math.sin(F.bend));
+    ed.normalize();
+    const e = this._elbow.copy(wrist).addScaledVector(ed, fl);
+
     const s0 = this._sh.copy(e).addScaledVector(F.back, ARM.upper);
     arm.shoulder.position.copy(s0);
     _v.copy(e).sub(s0).normalize();
@@ -694,22 +709,6 @@ export class ViewModel {
     _q2.copy(arm.upper.quaternion).invert();
     _v5.applyQuaternion(_q2);
     arm.fore.quaternion.setFromUnitVectors(UP, _v5);
-
-    // 腕部弯曲限制
-    const f = this._fore.copy(wrist).sub(e).normalize();
-    const d = f.dot(y);
-    if (d < Math.cos(F.bend)) {
-      t2.copy(f).addScaledVector(n, -f.dot(n));
-      const pl = t2.length();
-      if (pl > 1e-4) {
-        t2.multiplyScalar(1 / pl);
-        // 掌面内朝 f 转 bend 角后的方向（保持在掌面上，与 f 夹角恰为 bend）
-        t2.multiplyScalar(Math.cos(F.bend)).addScaledVector(n, -Math.sin(F.bend));
-        const ang = Math.acos(clamp(d, -1, 1));
-        y.lerp(t2, clamp01((ang - F.bend) / Math.max(ang, 1e-4))).normalize();
-        x.crossVectors(y, n).normalize();
-      }
-    }
 
     _m.makeBasis(x, y, n);
     _q3.setFromRotationMatrix(_m);
