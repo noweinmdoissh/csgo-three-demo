@@ -1,0 +1,19 @@
+# 截图产物（335MB，验证用，不入库）
+shots/
+
+# 临时调试页（验证握姿/枪模/角色用，验证完可删）
+_guns.html
+_guns.js
+_humantest.html
+_humantest.js
+_vmp.html
+_vmp.js
+
+# 本地服务日志
+*.log
+nohup.out
+
+# 依赖与构建产物
+node_modules/
+dist/
+.DS_Store

@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CS3D · Dust Line — Three.js 战术射击 Demo</title>
+<link rel="stylesheet" href="src/ui/style.css">
+<script type="importmap">
+{
+  "imports": {
+    "#three": "./vendor/three/build/three.module.js",
+    "#three/addons/": "./vendor/three/examples/"
+  }
+}
+</script>
+</head>
+<body>
+  <canvas id="view"></canvas>
+  <div id="ui"></div>
+  <div id="boot">
+    <div class="boot-title">CS<span>3D</span> · DUST LINE</div>
+    <div class="boot-bar"><i id="boot-fill"></i></div>
+    <div id="boot-msg">正在生成地图…</div>
+  </div>
+  <script type="module" src="src/main.js"></script>
+</body>
+</html>

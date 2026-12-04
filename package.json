@@ -1,0 +1,14 @@
+{
+  "name": "cs3d-dust-line",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Three.js 战术射击 demo（零构建、零外部素材）",
+  "imports": {
+    "#three": "./vendor/three/build/three.module.js",
+    "#three/addons/*": "./vendor/three/examples/*"
+  },
+  "scripts": {
+    "start": "python3 tools/serve.py 8765"
+  }
+}
