@@ -63,17 +63,17 @@ const KIND_OF = { ak: 'rifle', m4: 'rifle', awp: 'sniper', glock: 'pistol', usp:
 //   at   : 左手拉机柄 / 拉套筒时的目标点（相对 gripR）
 const GRIPS = {
   rifle: {
-    R: { off: V(0.034, -0.02, -0.006), n: V(-0.97, 0, -0.24).normalize(), t: V(0, 0.99, -0.14).normalize(), roll: 0, curl: 0.66, index: 0.22, thumb: 0.9, bend: 1.1, fore: V(-0.66, 0.52, -0.54).normalize() },
+    R: { off: V(0.034, -0.02, -0.006), n: V(-0.97, 0, -0.24).normalize(), t: V(0, 0.99, -0.14).normalize(), roll: 0, curl: 0.8, index: 0.22, thumb: 0.9, bend: 1.1, fore: V(-0.66, 0.52, -0.54).normalize() },
     L: { off: V(-0.012, -0.042, 0), n: V(0.3, 0.95, 0).normalize(), t: V(0, 0, -1), roll: -0.35, curl: 0.74, thumb: 0.55, bend: 1.1, fore: V(0.62, 0.62, -0.48).normalize() },
     rack: { at: V(0.075, 0.085, -0.055), n: V(-0.25, -0.97, 0).normalize(), t: V(0, 0, -1), roll: 0, curl: 0.78, thumb: 0.5, fore: V(0.62, 0.62, -0.48).normalize() },
   },
   sniper: {
-    R: { off: V(0.034, -0.02, -0.006), n: V(-0.97, 0, -0.24).normalize(), t: V(0, 0.99, -0.14).normalize(), roll: 0, curl: 0.66, index: 0.22, thumb: 0.9, bend: 1.1, fore: V(-0.66, 0.52, -0.54).normalize() },
+    R: { off: V(0.034, -0.02, -0.006), n: V(-0.97, 0, -0.24).normalize(), t: V(0, 0.99, -0.14).normalize(), roll: 0, curl: 0.8, index: 0.22, thumb: 0.9, bend: 1.1, fore: V(-0.66, 0.52, -0.54).normalize() },
     L: { off: V(-0.012, -0.042, 0), n: V(0.3, 0.95, 0).normalize(), t: V(0, 0, -1), roll: -0.35, curl: 0.74, thumb: 0.55, bend: 1.1, fore: V(0.62, 0.62, -0.48).normalize() },
     rack: { at: V(0.09, 0.085, 0.02), n: V(-0.25, -0.97, 0).normalize(), t: V(0, 0, -1), roll: 0, curl: 0.78, thumb: 0.5, fore: V(0.62, 0.62, -0.48).normalize() },
   },
   pistol: {
-    R: { off: V(0.033, -0.012, -0.004), n: V(-0.95, 0, -0.3).normalize(), t: V(0, 0.96, -0.28).normalize(), roll: 0, curl: 0.66, index: 0.22, thumb: 0.9, bend: 1.1, fore: V(-0.66, 0.52, -0.54).normalize() },
+    R: { off: V(0.033, -0.012, -0.004), n: V(-0.95, 0, -0.3).normalize(), t: V(0, 0.96, -0.28).normalize(), roll: 0, curl: 0.72, index: 0.22, thumb: 0.9, bend: 1.1, fore: V(-0.66, 0.52, -0.54).normalize() },
     L: { off: V(-0.05, -0.006, 0.014), n: V(0.9, 0, -0.42).normalize(), t: V(0, 0.96, -0.28).normalize(), roll: 0.3, curl: 0.86, thumb: 0.3, bend: 1.1, fore: V(0.62, 0.62, -0.48).normalize() },
     rack: { at: V(0, 0.075, -0.04), n: V(0, -1, 0), t: V(0, 0, 1), roll: 0, curl: 0.6, thumb: 0.3, fore: V(0.62, 0.62, -0.48).normalize() },
   },
